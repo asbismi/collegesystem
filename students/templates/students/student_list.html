@@ -1,0 +1,14 @@
+<h1>{{ welcome_message }}</h1>
+
+<ul>
+  {% for student in students %}
+    <li>{{ student }}</li>
+  {% endfor %}
+</ul>
+
+<form method="post">
+  {% csrf_token %}
+  <button type="submit">Reload Students</button>
+</form>
+
+<a href="{% url 'home' %}">Back to Home</a>
